@@ -1,0 +1,209 @@
+{
+  "updated_at": "2026-03-13T15:13:33.739163",
+  "experts": {
+    "zhuwang": {
+      "expert_name": "🕸️ 蛛网",
+      "expert_id": "zhuwang",
+      "status": "healthy",
+      "health_score": 95.5,
+      "last_active": "2026-03-12T23:04:00",
+      "metrics": {
+        "response_time": {
+          "current_value": 2.5,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 10.0,
+            "critical": 30.0,
+            "weight": 0.3
+          }
+        },
+        "success_rate": {
+          "current_value": 98.5,
+          "status": "critical",
+          "threshold": {
+            "healthy": 95.0,
+            "warning": 80.0,
+            "critical": 50.0,
+            "weight": 0.4
+          }
+        },
+        "activity": {
+          "current_value": 0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 60,
+            "warning": 240,
+            "critical": 480,
+            "weight": 0.2
+          }
+        },
+        "error_rate": {
+          "current_value": 1.5,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 15.0,
+            "critical": 30.0,
+            "weight": 0.1
+          }
+        }
+      },
+      "alerts": [],
+      "updated_at": "2026-03-12T23:04:00"
+    },
+    "majiang": {
+      "expert_name": "⚡ 码匠",
+      "expert_id": "majiang",
+      "status": "healthy",
+      "health_score": 97.2,
+      "last_active": "2026-03-12T23:04:00",
+      "metrics": {
+        "response_time": {
+          "current_value": 1.8,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 10.0,
+            "critical": 30.0,
+            "weight": 0.3
+          }
+        },
+        "success_rate": {
+          "current_value": 99.2,
+          "status": "critical",
+          "threshold": {
+            "healthy": 95.0,
+            "warning": 80.0,
+            "critical": 50.0,
+            "weight": 0.4
+          }
+        },
+        "activity": {
+          "current_value": 0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 60,
+            "warning": 240,
+            "critical": 480,
+            "weight": 0.2
+          }
+        },
+        "error_rate": {
+          "current_value": 0.8,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 15.0,
+            "critical": 30.0,
+            "weight": 0.1
+          }
+        }
+      },
+      "alerts": [],
+      "updated_at": "2026-03-12T23:04:00"
+    },
+    "linggan": {
+      "expert_name": "💡 灵感",
+      "expert_id": "linggan",
+      "status": "healthy",
+      "health_score": 92.0,
+      "last_active": "2026-03-12T22:58:00",
+      "metrics": {
+        "response_time": {
+          "current_value": 3.2,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 10.0,
+            "critical": 30.0,
+            "weight": 0.3
+          }
+        },
+        "success_rate": {
+          "current_value": 96.0,
+          "status": "critical",
+          "threshold": {
+            "healthy": 95.0,
+            "warning": 80.0,
+            "critical": 50.0,
+            "weight": 0.4
+          }
+        },
+        "activity": {
+          "current_value": 6,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 60,
+            "warning": 240,
+            "critical": 480,
+            "weight": 0.2
+          }
+        },
+        "error_rate": {
+          "current_value": 4.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 15.0,
+            "critical": 30.0,
+            "weight": 0.1
+          }
+        }
+      },
+      "alerts": [],
+      "updated_at": "2026-03-12T22:58:00"
+    },
+    "majiang_lite": {
+      "expert_name": "码匠Lite",
+      "expert_id": "majiang_lite",
+      "status": "healthy",
+      "health_score": 100.0,
+      "last_active": "2026-03-13T15:13:33.739163",
+      "metrics": {
+        "response_time": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 10.0,
+            "critical": 30.0,
+            "weight": 0.3
+          }
+        },
+        "success_rate": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 95.0,
+            "warning": 80.0,
+            "critical": 50.0,
+            "weight": 0.4
+          }
+        },
+        "activity": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 60,
+            "warning": 240,
+            "critical": 480,
+            "weight": 0.2
+          }
+        },
+        "error_rate": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 15.0,
+            "critical": 30.0,
+            "weight": 0.1
+          }
+        }
+      },
+      "alerts": [],
+      "updated_at": "2026-03-13T15:13:33.739163"
+    }
+  }
+}

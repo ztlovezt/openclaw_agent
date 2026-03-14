@@ -1,0 +1,26 @@
+{
+  "task_type": "doc_write",
+  "version": "2.0",
+  "template_name": "Documentation Task",
+  "description": "文档编写任务模板",
+  "default_priority": "P3",
+  "required_fields": ["doc_title"],
+  "content": {
+    "title_template": "文档编写: {doc_title}",
+    "description": "编写技术文档、用户手册或API文档。",
+    "requirements": [
+      "理解文档目标和受众",
+      "组织清晰的文档结构",
+      "使用准确的术语",
+      "提供示例代码"
+    ],
+    "acceptance_criteria": [
+      "文档结构清晰",
+      "内容准确完整",
+      "示例可运行",
+      "格式规范统一"
+    ]
+  },
+  "tools_allowed": ["read", "write", "edit"],
+  "estimated_time": 90
+}

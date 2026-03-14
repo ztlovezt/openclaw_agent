@@ -1,0 +1,26 @@
+{
+  "task_type": "code_review",
+  "version": "2.0",
+  "template_name": "Code Review Task",
+  "description": "代码审查任务模板",
+  "default_priority": "P2",
+  "required_fields": ["target"],
+  "content": {
+    "title_template": "代码审查: {target}",
+    "description": "对指定代码进行审查，检查代码质量、安全性和最佳实践遵循情况。",
+    "requirements": [
+      "检查代码风格和规范遵循",
+      "识别潜在的安全漏洞",
+      "评估代码可维护性",
+      "提供改进建议"
+    ],
+    "acceptance_criteria": [
+      "完成代码文件审查",
+      "输出审查报告",
+      "列出所有发现的问题",
+      "提供修复建议"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "search"],
+  "estimated_time": 30
+}

@@ -1,0 +1,26 @@
+{
+  "task_type": "bug_fix",
+  "version": "2.0",
+  "template_name": "Bug Fix Task",
+  "description": "Bug修复任务模板",
+  "default_priority": "P1",
+  "required_fields": ["issue_title"],
+  "content": {
+    "title_template": "Bug修复: {issue_title}",
+    "description": "修复报告的Bug问题，确保修复方案完整且不会引入新问题。",
+    "requirements": [
+      "复现并确认Bug",
+      "定位根本原因",
+      "实施修复方案",
+      "添加回归测试"
+    ],
+    "acceptance_criteria": [
+      "Bug被成功修复",
+      "通过所有测试用例",
+      "代码审查通过",
+      "更新相关文档"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "exec", "search"],
+  "estimated_time": 60
+}

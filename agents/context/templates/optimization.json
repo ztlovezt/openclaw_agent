@@ -1,0 +1,26 @@
+{
+  "task_type": "optimization",
+  "version": "2.0",
+  "template_name": "Optimization Task",
+  "description": "性能优化任务模板",
+  "default_priority": "P2",
+  "required_fields": ["target"],
+  "content": {
+    "title_template": "性能优化: {target}",
+    "description": "优化系统性能，提升响应速度和资源利用率。",
+    "requirements": [
+      "分析性能瓶颈",
+      "设计优化方案",
+      "实施优化代码",
+      "验证优化效果"
+    ],
+    "acceptance_criteria": [
+      "性能指标提升",
+      "资源占用优化",
+      "无功能回归",
+      "优化报告输出"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "exec", "search"],
+  "estimated_time": 150
+}

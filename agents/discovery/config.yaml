@@ -1,0 +1,297 @@
+# 主动式任务发现系统配置
+# Intelligent Task Discovery System Configuration
+
+# 系统设置
+system:
+  name: "Intelligent Task Discovery System"
+  version: "2.0.0"
+  debug: false
+  log_level: "INFO"
+  timezone: "Asia/Shanghai"
+
+# 工作空间配置
+workspace:
+  path: "~/.openclaw/workspace"
+  auto_scan: true
+  scan_interval: 300  # 秒
+
+# 发现层配置
+discovery:
+  # 文件系统发现器
+  filesystem:
+    enabled: true
+    patterns:
+      - "*.py"
+      - "*.js"
+      - "*.ts"
+      - "*.md"
+      - "*.json"
+      - "*.yaml"
+      - "*.yml"
+    ignore_patterns:
+      - "node_modules/*"
+      - ".git/*"
+      - "__pycache__/*"
+      - "*.pyc"
+      - ".pytest_cache/*"
+      - ".coverage"
+      - "*.log"
+      - ".clawhub/*"
+      - ".agents/*"
+      - "venv/*"
+      - ".venv/*"
+    recursive: true
+    debounce_seconds: 1.0
+
+  # 飞书发现器
+  feishu:
+    enabled: false  # 需要配置后启用
+    webhook_path: "/webhook/feishu"
+    webhook_port: 8080
+    host: "0.0.0.0"
+    app_id: ""  # 飞书应用ID
+    app_secret: ""  # 飞书应用密钥
+    verification_token: ""  # 验证token
+    encrypt_key: ""  # 加密密钥(可选)
+    keywords:
+      - "任务"
+      - "task"
+      - "TODO"
+      - "待办"
+      - "帮忙"
+      - "紧急"
+      - "待跟进"
+      - "审查"
+      - "review"
+      - "写代码"
+      - "查一下"
+      - "调研"
+    groups: []  # 监听的群组ID列表
+
+  # Git发现器
+  git:
+    enabled: true
+    watch_interval: 60  # 秒
+    branches_to_watch:
+      - "main"
+      - "master"
+      - "develop"
+    max_commits_per_check: 10
+
+  # 定时扫描器
+  scheduled:
+    enabled: true
+    timezone: "Asia/Shanghai"
+    job_defaults:
+      coalesce: true
+      max_instances: 1
+      misfire_grace_time: 300
+
+  # AI推理引擎
+  ai_inference:
+    enabled: true
+    interval_minutes: 30
+    thresholds:
+      inactive_days: 3
+      file_accumulation: 10
+      commit_accumulation: 5
+      pending_review_hours: 24
+      reminder_interval_hours: 24
+
+# 分析层配置
+analysis:
+  # 任务分析器
+  task_analyzer:
+    enabled: true
+    similarity_threshold: 0.6
+
+  # 优先级算法
+  prioritizer:
+    enabled: true
+    weights:
+      emergency: 0.30
+      importance: 0.25
+      effort: 0.20
+      deadline: 0.15
+      context: 0.10
+    history_window_days: 30
+
+  # 上下文分析器
+  context_analyzer:
+    enabled: true
+    max_history_days: 90
+
+# 调度层配置
+scheduler:
+  enabled: true
+  max_concurrent: 3
+  resource_limits:
+    cpu_percent: 80.0
+    memory_mb: 4096
+    agent_slots: 5
+  queue:
+    max_size: 500
+    priority_boost_interval: 300  # 低优先级任务提升间隔(秒)
+
+# 路由配置
+router:
+  enabled: true
+  strategy: "intelligent"  # round_robin, weighted, least_connections, intelligent
+  load_balancing:
+    round_robin:
+      enabled: false
+    weighted:
+      enabled: true
+      weights:
+        码匠: 1.0
+        蛛网: 1.0
+        灵感: 1.0
+    least_connections:
+      enabled: false
+  skill_mapping:
+    coding: "码匠"
+    code_review: "码匠"
+    research: "蛛网"
+    writing: "灵感"
+    analysis: "码匠"
+    bug_fix: "码匠"
+
+# 定时任务模板
+scheduled_tasks:
+  - name: "daily_health_check"
+    template: "daily_health_check"
+    enabled: true
+  
+  - name: "hourly_sync"
+    template: "hourly_sync"
+    enabled: true
+  
+  - name: "memory_cleanup"
+    template: "memory_cleanup"
+    enabled: true
+  
+  - name: "weekly_report"
+    template: "weekly_report"
+    enabled: true
+  
+  - name: "custom_task"
+    template: null
+    enabled: false
+    trigger_type: "cron"
+    trigger_config:
+      hour: 14
+      minute: 0
+    task_type: "maintenance"
+    priority: 40
+    payload:
+      action: "custom_action"
+
+# 通知配置
+notification:
+  enabled: true
+  channels:
+    feishu:
+      enabled: true
+      webhook_url: ""
+      default_channel: "oc_e16bed73d0ff895f78137df9586e14a8"
+    
+    console:
+      enabled: true
+      level: "INFO"
+
+# 监控配置
+monitoring:
+  enabled: true
+  metrics:
+    - event_count
+    - task_count
+    - queue_depth
+    - processing_latency
+    - success_rate
+  
+  health_check:
+    interval: 60
+    timeout: 10
+
+# 数据持久化
+persistence:
+  enabled: true
+  storage_type: "json"  # json, sqlite
+  data_dir: "~/.openclaw/workspace/data"
+  auto_save_interval: 300
+  max_history_size: 10000
+
+# 安全配置
+security:
+  enabled: true
+  max_event_size: 1048576  # 1MB
+  max_payload_size: 5242880  # 5MB
+  allowed_sources:
+    - filesystem
+    - feishu
+    - git
+    - scheduled
+    - ai_inference
+    - manual
+  
+  rate_limiting:
+    enabled: true
+    max_events_per_minute: 100
+    max_tasks_per_minute: 20
+
+# 性能调优
+performance:
+  # 异步设置
+  async_workers: 4
+  max_concurrent_tasks: 10
+  
+  # 缓存设置
+  cache_enabled: true
+  cache_ttl: 300
+  max_cache_size: 1000
+  
+  # 批处理
+  batch_processing:
+    enabled: true
+    batch_size: 10
+    batch_timeout: 5
+
+# 测试配置
+testing:
+  enabled: false
+  mock_mode: false
+  test_data_dir: "./test_data"
+
+# Agent配置
+agents:
+  码匠:
+    id: "code_expert"
+    enabled: true
+    skills:
+      - coding
+      - code_review
+      - bug_fix
+      - refactor
+      - test
+    max_concurrent: 2
+    priority_boost: 0
+  
+  蛛网:
+    id: "info_expert"
+    enabled: true
+    skills:
+      - research
+      - analysis
+      - monitoring
+    max_concurrent: 3
+    priority_boost: 0
+  
+  灵感:
+    id: "product_expert"
+    enabled: true
+    skills:
+      - writing
+      - doc
+      - design
+    max_concurrent: 2
+    priority_boost: 0

@@ -1,0 +1,26 @@
+{
+  "task_type": "refactor",
+  "version": "2.0",
+  "template_name": "Refactoring Task",
+  "description": "代码重构任务模板",
+  "default_priority": "P2",
+  "required_fields": ["target"],
+  "content": {
+    "title_template": "代码重构: {target}",
+    "description": "重构代码以提高可维护性、性能和可读性。",
+    "requirements": [
+      "分析现有代码问题",
+      "制定重构计划",
+      "分步实施重构",
+      "保持功能不变"
+    ],
+    "acceptance_criteria": [
+      "代码质量提升",
+      "所有测试通过",
+      "性能无退化",
+      "文档更新"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "exec", "search"],
+  "estimated_time": 180
+}

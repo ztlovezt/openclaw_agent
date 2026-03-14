@@ -1,0 +1,23 @@
+[run]
+source = agents/prompt
+branch = True
+omit = 
+    */tests/*
+    */test_*.py
+    */__pycache__/*
+    */demo*
+    */venv/*
+    */.venv/*
+
+[report]
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    pass
+    # skip coverage
+    def demo
+show_missing = True
+skip_covered = False
+sort = Cover

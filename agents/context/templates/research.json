@@ -1,0 +1,26 @@
+{
+  "task_type": "research",
+  "version": "2.0",
+  "template_name": "Research Task",
+  "description": "调研分析任务模板",
+  "default_priority": "P2",
+  "required_fields": ["topic"],
+  "content": {
+    "title_template": "调研分析: {topic}",
+    "description": "对指定主题进行深入调研分析，输出结构化报告。",
+    "requirements": [
+      "收集相关资料和信息",
+      "分析竞品或现有方案",
+      "评估可行性和优劣",
+      "提出建议和方案"
+    ],
+    "acceptance_criteria": [
+      "调研报告完整",
+      "分析深入透彻",
+      "建议具体可行",
+      "引用资料可靠"
+    ]
+  },
+  "tools_allowed": ["read", "web_search", "web_fetch"],
+  "estimated_time": 120
+}

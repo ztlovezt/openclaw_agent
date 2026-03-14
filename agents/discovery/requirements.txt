@@ -1,0 +1,26 @@
+# Phase 3: 主动式任务发现系统 - Python依赖
+
+# 核心依赖
+watchdog>=3.0.0          # 文件系统监听
+apscheduler>=3.10.0      # 定时任务调度
+GitPython>=3.1.0         # Git操作
+pyyaml>=6.0              # YAML配置文件
+
+# 异步Web服务
+aiohttp>=3.9.0           # 异步HTTP客户端/服务器
+aiohttp-cors>=0.7.0      # CORS支持
+
+# 测试框架
+pytest>=7.4.0            # 测试框架
+pytest-cov>=4.0.0        # 测试覆盖率
+pytest-asyncio>=0.21.0   # 异步测试支持
+
+# 数据处理（可选）
+python-dateutil>=2.8.0   # 日期解析
+
+# 开发工具（可选）
+# pytest-mock>=3.10.0     # Mock支持
+# pytest-xdist>=3.0.0     # 并行测试
+# black>=23.0.0           # 代码格式化
+# flake8>=6.0.0           # 代码检查
+# mypy>=1.0.0             # 类型检查

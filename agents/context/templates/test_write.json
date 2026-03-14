@@ -1,0 +1,26 @@
+{
+  "task_type": "test_write",
+  "version": "2.0",
+  "template_name": "Test Writing Task",
+  "description": "测试编写任务模板",
+  "default_priority": "P2",
+  "required_fields": ["target_module"],
+  "content": {
+    "title_template": "测试编写: {target_module}",
+    "description": "为指定模块编写测试用例，确保代码质量。",
+    "requirements": [
+      "理解被测代码逻辑",
+      "设计覆盖各种场景的用例",
+      "包括正常和异常情况",
+      "确保测试可维护"
+    ],
+    "acceptance_criteria": [
+      "测试用例覆盖主要逻辑",
+      "所有测试通过",
+      "边界条件被覆盖",
+      "测试报告生成"
+    ]
+  },
+  "tools_allowed": ["read", "write", "edit", "exec"],
+  "estimated_time": 120
+}

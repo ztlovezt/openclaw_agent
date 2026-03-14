@@ -1,0 +1,59 @@
+[run]
+# 源代码目录
+source = 
+    memory
+    tests
+
+# 省略的文件
+omit = 
+    */tests/*
+    */venv/*
+    */env/*
+    */__pycache__/*
+    */site-packages/*
+    */test_*.py
+
+# 分支覆盖率
+branch = True
+
+# 并行模式
+parallel = False
+
+# 数据文件位置
+data_file = .coverage
+
+[report]
+# 排除的行
+exclude_lines =
+    pragma: no cover
+    def __repr__
+    raise AssertionError
+    raise NotImplementedError
+    if __name__ == .__main__.:
+    if TYPE_CHECKING:
+
+# 显示缺失的行
+show_missing = True
+
+# 跳过已覆盖的文件
+skip_covered = False
+
+# 覆盖率精度
+precision = 2
+
+# 排序方式
+sort = Cover
+
+# 最小覆盖率阈值
+fail_under = 70
+
+[html]
+# HTML报告目录
+directory = reports/htmlcov
+
+# 标题
+title = 蛛网索引系统覆盖率报告
+
+[xml]
+# XML报告输出
+output = reports/coverage.xml

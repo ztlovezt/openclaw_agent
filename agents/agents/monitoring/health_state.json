@@ -1,0 +1,56 @@
+{
+  "updated_at": "2026-03-12T23:57:11.765262",
+  "experts": {
+    "conv_test": {
+      "expert_name": "便捷测试",
+      "expert_id": "conv_test",
+      "status": "healthy",
+      "health_score": 100.0,
+      "last_active": "2026-03-12T23:57:11.765262",
+      "metrics": {
+        "response_time": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 10.0,
+            "critical": 30.0,
+            "weight": 0.3
+          }
+        },
+        "success_rate": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 95.0,
+            "warning": 80.0,
+            "critical": 50.0,
+            "weight": 0.4
+          }
+        },
+        "activity": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 60,
+            "warning": 240,
+            "critical": 480,
+            "weight": 0.2
+          }
+        },
+        "error_rate": {
+          "current_value": 0.0,
+          "status": "healthy",
+          "threshold": {
+            "healthy": 5.0,
+            "warning": 15.0,
+            "critical": 30.0,
+            "weight": 0.1
+          }
+        }
+      },
+      "alerts": [],
+      "updated_at": "2026-03-12T23:57:11.765262"
+    }
+  }
+}

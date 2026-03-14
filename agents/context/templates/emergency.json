@@ -1,0 +1,26 @@
+{
+  "task_type": "emergency",
+  "version": "2.0",
+  "template_name": "Emergency Task",
+  "description": "紧急处理任务模板",
+  "default_priority": "P0",
+  "required_fields": ["issue"],
+  "content": {
+    "title_template": "🚨 紧急处理: {issue}",
+    "description": "处理紧急问题，需要立即响应和快速解决。",
+    "requirements": [
+      "快速评估问题严重性",
+      "实施临时缓解措施",
+      "修复根本问题",
+      "验证修复效果"
+    ],
+    "acceptance_criteria": [
+      "问题被紧急处理",
+      "服务恢复正常",
+      "事后分析报告",
+      "预防措施制定"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "write", "exec", "search", "web_search"],
+  "estimated_time": 60
+}

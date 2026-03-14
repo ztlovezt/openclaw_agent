@@ -1,0 +1,26 @@
+{
+  "task_type": "feature_dev",
+  "version": "2.0",
+  "template_name": "Feature Development Task",
+  "description": "功能开发任务模板",
+  "default_priority": "P2",
+  "required_fields": ["feature_name"],
+  "content": {
+    "title_template": "功能开发: {feature_name}",
+    "description": "开发新功能，包括设计、实现、测试和文档。",
+    "requirements": [
+      "理解功能需求和设计",
+      "编写核心实现代码",
+      "添加单元测试",
+      "编写技术文档"
+    ],
+    "acceptance_criteria": [
+      "功能按需求实现",
+      "代码通过审查",
+      "测试覆盖率达标",
+      "文档完整"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "write", "exec", "search"],
+  "estimated_time": 240
+}

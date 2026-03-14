@@ -1,0 +1,90 @@
+[
+  {
+    "trigger_id": "urgent_20260311_204325_56",
+    "type": "urgent_tag",
+    "level": "critical",
+    "source": "memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:25.097977",
+    "notified": true
+  },
+  {
+    "trigger_id": "urgent_20260311_204325_208",
+    "type": "urgent_tag",
+    "level": "critical",
+    "source": "memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:25.097977",
+    "notified": true
+  },
+  {
+    "trigger_id": "keyword_20260311_204325_144",
+    "type": "keyword",
+    "level": "high",
+    "source": "memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:25.097977",
+    "notified": false
+  },
+  {
+    "trigger_id": "keyword_20260311_204325_182",
+    "type": "keyword",
+    "level": "medium",
+    "source": "memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:25.097977",
+    "notified": false
+  },
+  {
+    "trigger_id": "urgent_20260311_204333_56",
+    "type": "urgent_tag",
+    "level": "critical",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:33.282314",
+    "notified": true
+  },
+  {
+    "trigger_id": "urgent_20260311_204333_208",
+    "type": "urgent_tag",
+    "level": "critical",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:33.283325",
+    "notified": true
+  },
+  {
+    "trigger_id": "keyword_20260311_204333_144",
+    "type": "keyword",
+    "level": "high",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:33.283325",
+    "notified": false
+  },
+  {
+    "trigger_id": "keyword_20260311_204333_182",
+    "type": "keyword",
+    "level": "medium",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\test_urgent_2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:33.283325",
+    "notified": false
+  },
+  {
+    "trigger_id": "urgent_20260311_204338_2278",
+    "type": "urgent_tag",
+    "level": "critical",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:38.013287",
+    "notified": true
+  },
+  {
+    "trigger_id": "keyword_20260311_204338_705",
+    "type": "keyword",
+    "level": "high",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:38.013287",
+    "notified": false
+  },
+  {
+    "trigger_id": "keyword_20260311_204338_1909",
+    "type": "keyword",
+    "level": "medium",
+    "source": "C:\\Users\\Administrator\\.openclaw\\workspace\\memory\\2026-03-11.md",
+    "detected_at": "2026-03-11T20:43:38.013287",
+    "notified": false
+  }
+]

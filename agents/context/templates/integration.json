@@ -1,0 +1,26 @@
+{
+  "task_type": "integration",
+  "version": "2.0",
+  "template_name": "Integration Task",
+  "description": "系统集成任务模板",
+  "default_priority": "P1",
+  "required_fields": ["components"],
+  "content": {
+    "title_template": "系统集成: {components}",
+    "description": "将多个组件或服务集成，确保协同工作。",
+    "requirements": [
+      "理解各组件接口",
+      "设计集成方案",
+      "实现集成代码",
+      "测试集成效果"
+    ],
+    "acceptance_criteria": [
+      "组件成功集成",
+      "接口调用正常",
+      "数据流转正确",
+      "集成测试通过"
+    ]
+  },
+  "tools_allowed": ["read", "edit", "write", "exec"],
+  "estimated_time": 180
+}
